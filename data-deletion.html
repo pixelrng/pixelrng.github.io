@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Deletion Request — PixelRNG</title>
+  <link rel="icon" href="Assets/logo.png" type="image/png" />
+  <meta name="description" content="Request deletion of your personal data from PixelRNG.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom right, #f8f9fb, #e9ecf1);
+      color: #333;
+    }
+
+    header {
+      background: #1e1e2f;
+      color: #fff;
+      padding: 40px 20px 30px;
+      text-align: center;
+    }
+
+    header img {
+      height: 48px;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin: 10px 0 5px;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #ccc;
+    }
+
+    nav {
+      background: #2a2a44;
+      text-align: center;
+      padding: 12px 0;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      color: #1abc9c;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      padding: 30px;
+      margin-bottom: 20px;
+    }
+
+    section h2 {
+      margin-top: 0;
+      color: #1e1e2f;
+      font-size: 1.3rem;
+    }
+
+    section h3 {
+      color: #1e1e2f;
+      font-size: 1.1rem;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    section p {
+      line-height: 1.6;
+      margin: 10px 0;
+      color: #555;
+    }
+
+    section ul, section ol {
+      margin: 15px 0;
+      padding-left: 20px;
+    }
+
+    section li {
+      margin: 8px 0;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .info-box {
+      background: #e8f4f8;
+      border: 1px solid #b3dfe0;
+      border-radius: 8px;
+      padding: 15px;
+      margin: 15px 0;
+    }
+
+    .info-box strong {
+      color: #0d5a66;
+    }
+
+    .action-box {
+      background: #f0f4f8;
+      border-left: 4px solid #1abc9c;
+      padding: 20px;
+      border-radius: 4px;
+      margin: 20px 0;
+    }
+
+    .action-box p {
+      margin: 10px 0;
+    }
+
+    .action-box a {
+      display: inline-block;
+      background: #1abc9c;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 10px;
+      font-size: 1rem;
+    }
+
+    .action-box a:hover {
+      background: #159b82;
+    }
+
+    .step-list {
+      list-style: decimal;
+      counter-reset: step-counter;
+    }
+
+    .step-list li {
+      margin-bottom: 15px;
+      padding-left: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    table th, table td {
+      border: 1px solid #e0e0e0;
+      padding: 12px;
+      text-align: left;
+    }
+
+    table th {
+      background: #f8f9fb;
+      font-weight: 600;
+      color: #1e1e2f;
+    }
+
+    table tr:hover {
+      background: #fafbfc;
+    }
+
+    a {
+      color: #1abc9c;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #888;
+      font-size: 0.9rem;
+      border-top: 1px solid #e0e0e0;
+      margin-top: 40px;
+    }
+
+    footer a {
+      margin: 0 10px;
+      color: #1abc9c;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 10px;
+      }
+
+      section {
+        padding: 20px;
+      }
+
+      table {
+        font-size: 0.9rem;
+      }
+
+      table th, table td {
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="Assets/logo.png" alt="PixelRNG Logo" />
+    <h1>PixelRNG</h1>
+    <p>Data Deletion & Privacy Requests</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="games.html">Games</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Data Deletion and Privacy Requests</h2>
+      <p>
+        Your privacy matters to us. PixelRNG is committed to respecting your rights regarding your personal data. 
+        This page explains how to request deletion of your information, unsubscribe from communications, 
+        or exercise other privacy rights.
+      </p>
+    </section>
+
+    <section>
+      <h2>Your Privacy Rights</h2>
+      <p>
+        Depending on your location, you have the right to:
+      </p>
+      <table>
+        <tr>
+          <th>Right</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td><strong>Access</strong></td>
+          <td>Request a copy of personal data we hold about you</td>
+        </tr>
+        <tr>
+          <td><strong>Deletion</strong></td>
+          <td>Request deletion of your personal data (right to be forgotten)</td>
+        </tr>
+        <tr>
+          <td><strong>Rectification</strong></td>
+          <td>Request correction of inaccurate or incomplete information</td>
+        </tr>
+        <tr>
+          <td><strong>Data Portability</strong></td>
+          <td>Request your data in a portable format (GDPR/CCPA)</td>
+        </tr>
+        <tr>
+          <td><strong>Opt-Out</strong></td>
+          <td>Opt out of personalized advertising and marketing communications</td>
+        </tr>
+        <tr>
+          <td><strong>Objection</strong></td>
+          <td>Object to processing of your data for certain purposes</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>How to Request Data Deletion</h2>
+      
+      <h3>What We Will Delete</h3>
+      <p>
+        When you request deletion, PixelRNG will delete:
+      </p>
+      <ul>
+        <li>Your email address and contact information</li>
+        <li>Your account information (if applicable)</li>
+        <li>Your gameplay progress and profile data</li>
+        <li>Your support and communication records</li>
+        <li>Any other personally identifiable information linked to your account</li>
+      </ul>
+
+      <h3>What We May Retain</h3>
+      <p>
+        Even after deletion, we may retain certain data for limited periods due to legal requirements:
+      </p>
+      <div class="info-box">
+        <strong>Legal Retention Exceptions:</strong>
+        <ul>
+          <li><strong>Financial Records:</strong> Tax and accounting records (7 years)</li>
+          <li><strong>Fraud Prevention:</strong> Fraud detection and prevention (up to 2 years)</li>
+          <li><strong>Legal Disputes:</strong> Data needed for legal proceedings</li>
+          <li><strong>Anonymous Data:</strong> Aggregate analytics (anonymized, cannot identify you)</li>
+          <li><strong>Device Identifiers:</strong> Advertising IDs for opt-out enforcement (limited time)</li>
+        </ul>
+      </div>
+
+      <h3>Deletion Process</h3>
+      <div class="action-box">
+        <p><strong>To request data deletion:</strong></p>
+        <p>Send an email to <a href="mailto:support@pixelrng.com?subject=Data%20Deletion%20Request">support@pixelrng.com</a> with the subject line:</p>
+        <p><strong>"Data Deletion Request"</strong></p>
+        <a href="mailto:support@pixelrng.com?subject=Data%20Deletion%20Request">Send Deletion Request Email</a>
+      </div>
+
+      <h3>Information Required for Your Request</h3>
+      <p>
+        To process your request efficiently, please include:
+      </p>
+      <div class="info-box">
+        <ol class="step-list">
+          <li><strong>Full Name:</strong> Your name as registered with PixelRNG</li>
+          <li><strong>Email Address:</strong> The email address associated with your account(s)</li>
+          <li><strong>Device Information (if no account):</strong>
+            <ul>
+              <li>Device type (iPhone, Android)</li>
+              <li>Device model</li>
+              <li>Approximate date you installed our game</li>
+            </ul>
+          </li>
+          <li><strong>Game Name(s):</strong> Which PixelRNG games you've used</li>
+          <li><strong>Request Type:</strong> Specify if you want:
+            <ul>
+              <li>Full account and data deletion</li>
+              <li>Access to your data</li>
+              <li>Data correction</li>
+              <li>Other privacy request</li>
+            </ul>
+          </li>
+          <li><strong>Verification:</strong> A statement confirming your identity (e.g., "I am [Name] and request deletion of my PixelRNG account data")</li>
+        </ol>
+      </div>
+
+      <h3>Response Timeline</h3>
+      <p>
+        We aim to respond to data deletion requests within:
+      </p>
+      <ul>
+        <li><strong>30 days:</strong> Standard processing time</li>
+        <li><strong>45 days:</strong> May be extended if request is complex or requires verification</li>
+        <li><strong>Confirmation:</strong> You will receive an email confirming completion of deletion</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Account Deletion for Registered Users</h2>
+      <p>
+        If you have an account with PixelRNG:
+      </p>
+      <ol class="step-list">
+        <li><strong>Visit account settings</strong> in the app or web platform</li>
+        <li><strong>Look for "Delete Account" or "Close Account"</strong> option</li>
+        <li><strong>Confirm the action</strong> (this is usually irreversible)</li>
+        <li><strong>Your account and associated data will be deleted</strong></li>
+      </ol>
+      <p>
+        <strong>Note:</strong> Some data may be retained for backup or legal compliance purposes.
+      </p>
+      <p>
+        If you can't find the account deletion option, contact us at 
+        <a href="mailto:support@pixelrng.com">support@pixelrng.com</a> for assistance.
+      </p>
+    </section>
+
+    <section>
+      <h2>Unsubscribe from Marketing Communications</h2>
+      
+      <h3>Email Communications</h3>
+      <p>
+        If you receive promotional emails from PixelRNG, you can unsubscribe by:
+      </p>
+      <ul>
+        <li><strong>Click the "Unsubscribe" link</strong> at the bottom of any email</li>
+        <li><strong>Or reply</strong> to our marketing email with "UNSUBSCRIBE"</li>
+        <li><strong>Or email us</strong> at <a href="mailto:support@pixelrng.com">support@pixelrng.com</a> requesting removal from our mailing list</li>
+      </ul>
+
+      <h3>Push Notifications</h3>
+      <p>
+        To disable push notifications from our apps:
+      </p>
+      <ul>
+        <li><strong>iOS:</strong> Settings → [App Name] → Notifications → Toggle off</li>
+        <li><strong>Android:</strong> Settings → Apps → [App Name] → Notifications → Disable</li>
+      </ul>
+
+      <h3>SMS or Text Messages</h3>
+      <p>
+        If we send you SMS alerts or text messages, you can unsubscribe by replying "STOP".
+      </p>
+    </section>
+
+    <section>
+      <h2>Opt-Out of Personalized Advertising</h2>
+      
+      <h3>Disable Interest-Based Ads</h3>
+      <p>
+        Our games display ads that may be personalized based on your interests. You can limit this:
+      </p>
+      <ul>
+        <li><strong>iOS:</strong>
+          <ol>
+            <li>Go to Settings</li>
+            <li>Scroll to Privacy</li>
+            <li>Tap Apple Advertising</li>
+            <li>Toggle off "Personalized Ads"</li>
+          </ol>
+        </li>
+        <li><strong>Android:</strong>
+          <ol>
+            <li>Open Google Play Services Settings</li>
+            <li>Tap Ads</li>
+            <li>Select "Reset Advertising ID" or toggle off personalized ads</li>
+          </ol>
+        </li>
+      </ul>
+
+      <h3>Google Ad Personalization</h3>
+      <p>
+        To manage Google's personalization of ads across the web:
+      </p>
+      <ul>
+        <li>Visit <a href="https://adssettings.google.com" target="_blank">Google Ad Settings</a></li>
+        <li>Sign in with your Google account</li>
+        <li>Toggle off "Ads Personalization"</li>
+      </ul>
+
+      <h3>Your Choices</h3>
+      <p>
+        <strong>Important:</strong> Opting out of personalized ads does not mean you won't see ads. 
+        It means you'll see less targeted ads based on your activity.
+      </p>
+    </section>
+
+    <section>
+      <h2>Verification for Privacy Requests</h2>
+      <p>
+        To protect your privacy and security, we may verify your identity before processing requests. 
+        This may include:
+      </p>
+      <ul>
+        <li>Requesting your registered email address</li>
+        <li>Asking for the last four digits of a payment method (if applicable)</li>
+        <li>Requesting device information (ID, model, OS version)</li>
+        <li>Verifying your account username or player ID</li>
+      </ul>
+      <p>
+        <strong>We will never ask for:</strong> Full payment information, passwords, or authentication tokens.
+      </p>
+    </section>
+
+    <section>
+      <h2>Your Rights Under Regional Privacy Laws</h2>
+      
+      <h3>European Union (GDPR)</h3>
+      <p>
+        If you are in the EU/EEA, you have additional rights including:
+      </p>
+      <ul>
+        <li>Right to access, rectify, and erase your personal data</li>
+        <li>Right to restrict processing</li>
+        <li>Right to data portability</li>
+        <li>Right to object to processing</li>
+        <li>Right to withdraw consent</li>
+      </ul>
+      <p>
+        You also have the right to lodge a complaint with your national data protection authority.
+      </p>
+
+      <h3>California (CCPA)</h3>
+      <p>
+        If you are a California resident, you have the right to:
+      </p>
+      <ul>
+        <li>Know what personal information is collected, used, and shared</li>
+        <li>Delete personal information</li>
+        <li>Opt-out of "sales" or "sharing" of personal information</li>
+      </ul>
+
+      <h3>Other Jurisdictions</h3>
+      <p>
+        Similar privacy protections may apply in your region. Contact us if you have questions about 
+        your rights under local privacy laws.
+      </p>
+    </section>
+
+    <section>
+      <h2>Related Information</h2>
+      <p>
+        For more details about how we handle your data:
+      </p>
+      <ul>
+        <li><a href="privacy.html">Read our full Privacy Policy</a></li>
+        <li><a href="terms.html">Read our Terms of Service</a></li>
+        <li><a href="support.html">Contact PixelRNG Support</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact Us</h2>
+      <p>
+        If you have questions about data deletion, privacy rights, or need assistance with your request:
+      </p>
+      <div class="action-box">
+        <p><strong>Email:</strong> <a href="mailto:support@pixelrng.com">support@pixelrng.com</a></p>
+        <p><strong>Subject Line (for data requests):</strong> "Data Deletion Request" or "Privacy Request"</p>
+        <p><strong>Response Time:</strong> Within 30 days or as required by law</p>
+        <a href="mailto:support@pixelrng.com?subject=Data%20Deletion%20Request">Send Privacy Request</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="privacy.html">Privacy</a> | 
+    <a href="terms.html">Terms</a> | 
+    <a href="data-deletion.html">Data Deletion</a> | 
+    <a href="support.html">Support</a> |
+    <a href="https://www.pixelrng.com">Home</a>
+    <br>
+    © 2025 PixelRNG LLC. All rights reserved.
+  </footer>
+</body>
+</html>

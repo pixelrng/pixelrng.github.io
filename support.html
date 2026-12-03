@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — PixelRNG</title>
+  <link rel="icon" href="Assets/logo.png" type="image/png" />
+  <meta name="description" content="Get support for PixelRNG games. Report bugs, get help with purchases, and more.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom right, #f8f9fb, #e9ecf1);
+      color: #333;
+    }
+
+    header {
+      background: #1e1e2f;
+      color: #fff;
+      padding: 40px 20px 30px;
+      text-align: center;
+    }
+
+    header img {
+      height: 48px;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin: 10px 0 5px;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #ccc;
+    }
+
+    nav {
+      background: #2a2a44;
+      text-align: center;
+      padding: 12px 0;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      color: #1abc9c;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      padding: 30px;
+      margin-bottom: 20px;
+    }
+
+    section h2 {
+      margin-top: 0;
+      color: #1e1e2f;
+      font-size: 1.3rem;
+    }
+
+    section h3 {
+      color: #1e1e2f;
+      font-size: 1.1rem;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    section p {
+      line-height: 1.6;
+      margin: 10px 0;
+      color: #555;
+    }
+
+    section ul, section ol {
+      margin: 15px 0;
+      padding-left: 20px;
+    }
+
+    section li {
+      margin: 8px 0;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .game-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin: 20px 0;
+    }
+
+    .game-card {
+      background: #f8f9fb;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .game-card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .game-card h3 {
+      margin-top: 10px;
+      font-size: 1rem;
+    }
+
+    .game-card p {
+      font-size: 0.9rem;
+      color: #888;
+      margin: 8px 0;
+    }
+
+    .contact-box {
+      background: #f0f4f8;
+      border-left: 4px solid #1abc9c;
+      padding: 20px;
+      border-radius: 4px;
+      margin: 20px 0;
+    }
+
+    .contact-box p {
+      margin: 10px 0;
+    }
+
+    .contact-box a {
+      display: inline-block;
+      background: #1abc9c;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+
+    .contact-box a:hover {
+      background: #159b82;
+    }
+
+    .info-box {
+      background: #e8f4f8;
+      border: 1px solid #b3dfe0;
+      border-radius: 8px;
+      padding: 15px;
+      margin: 15px 0;
+    }
+
+    .info-box strong {
+      color: #0d5a66;
+    }
+
+    a {
+      color: #1abc9c;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #888;
+      font-size: 0.9rem;
+      border-top: 1px solid #e0e0e0;
+      margin-top: 40px;
+    }
+
+    footer a {
+      margin: 0 10px;
+      color: #1abc9c;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 10px;
+      }
+
+      section {
+        padding: 20px;
+      }
+
+      .game-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="Assets/logo.png" alt="PixelRNG Logo" />
+    <h1>PixelRNG</h1>
+    <p>Player Support</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="games.html">Games</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Player Support</h2>
+      <p>
+        Welcome to PixelRNG Player Support. We're here to help with technical issues, purchases, 
+        and general questions about our games. Choose your game below or contact us directly.
+      </p>
+    </section>
+
+    <section>
+      <h2>Our Games</h2>
+      <div class="game-list">
+        <div class="game-card">
+          <img src="Assets/TrainClicker/thumbnail.png" alt="Train Clicker Idle Evolution" />
+          <h3>Train Clicker Idle Evolution</h3>
+          <p><strong>Status:</strong> Available</p>
+          <p><strong>Platforms:</strong> iOS, Android</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to Report a Bug</h2>
+      <p>
+        Found a problem? We want to know so we can fix it. When reporting a bug, please include:
+      </p>
+      <div class="info-box">
+        <strong>Required Information:</strong>
+        <ul>
+          <li><strong>Game Name:</strong> Which game are you playing?</li>
+          <li><strong>Platform:</strong> iOS or Android?</li>
+          <li><strong>Device Model:</strong> (e.g., iPhone 14, Samsung Galaxy S23)</li>
+          <li><strong>OS Version:</strong> (e.g., iOS 17.0, Android 13)</li>
+          <li><strong>App Version:</strong> (found in app settings or app store)</li>
+          <li><strong>Description:</strong> What did you do, and what happened?</li>
+          <li><strong>Steps to Reproduce:</strong> How can we recreate the issue?</li>
+        </ul>
+      </div>
+      <p>
+        <strong>To report a bug:</strong> Send an email to 
+        <a href="mailto:support@pixelrng.com?subject=Bug%20Report%20-%20%5BGame%20Name%5D">support@pixelrng.com</a> 
+        with the subject line "Bug Report - [Your Game Name]"
+      </p>
+    </section>
+
+    <section>
+      <h2>Purchase and Restoration Help</h2>
+      
+      <h3>I Made an Accidental Purchase</h3>
+      <p>
+        In-app purchase refunds are handled by your platform provider:
+      </p>
+      <ul>
+        <li>
+          <strong>Apple App Store:</strong> Open the App Store, tap your profile icon, 
+          select "Purchase History," find the purchase, and select "Report a Problem."
+        </li>
+        <li>
+          <strong>Google Play:</strong> Open Google Play, go to your account, 
+          select "Payments and subscriptions," find the purchase, and request a refund.
+        </li>
+      </ul>
+      <p>
+        <strong>Typical refund windows:</strong> iOS (14 days), Android (48 hours).
+      </p>
+
+      <h3>I Want to Restore a Previous Purchase</h3>
+      <p>
+        If you've reinstalled the game or switched devices:
+      </p>
+      <ul>
+        <li><strong>Log in</strong> to the same platform account (Apple ID or Google account)</li>
+        <li><strong>Reinstall</strong> the game</li>
+        <li><strong>Your purchases should restore automatically</strong></li>
+      </ul>
+      <p>
+        If restoration doesn't work, please contact us with:
+      </p>
+      <ul>
+        <li>Your email address associated with the original purchase</li>
+        <li>The game name and version</li>
+        <li>Your device information</li>
+        <li>Your app store account details (if comfortable sharing)</li>
+      </ul>
+
+      <h3>I Haven't Received My Purchase</h3>
+      <p>
+        Sometimes purchases may take a few seconds to process. Try:
+      </p>
+      <ol>
+        <li>Close the game completely</li>
+        <li>Restart your device</li>
+        <li>Reopen the game</li>
+        <li>Check your purchase history in your app store</li>
+      </ol>
+      <p>
+        If you've completed the purchase but still don't have your items, contact support 
+        with your receipt information.
+      </p>
+    </section>
+
+    <section>
+      <h2>General Questions and Feedback</h2>
+      <p>
+        Have a question that's not listed above? We'd love to hear from you:
+      </p>
+      <ul>
+        <li>Game mechanic questions</li>
+        <li>Feature requests and suggestions</li>
+        <li>Gameplay tips and advice</li>
+        <li>Accessibility concerns</li>
+        <li>Other inquiries</li>
+      </ul>
+      <p>
+        Send your message to <a href="mailto:support@pixelrng.com">support@pixelrng.com</a> 
+        and we'll respond within 48-72 hours.
+      </p>
+    </section>
+
+    <section>
+      <h2>Privacy and Data</h2>
+      <p>
+        Questions about how we handle your data? Learn more:
+      </p>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a> — How we collect and use your information</li>
+        <li><a href="data-deletion.html">Data Deletion and Privacy Requests</a> — Request deletion of your personal data</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact PixelRNG Support</h2>
+      <div class="contact-box">
+        <p>
+          <strong>Email:</strong> <a href="mailto:support@pixelrng.com">support@pixelrng.com</a>
+        </p>
+        <p>
+          <strong>Response Time:</strong> We aim to respond within 48 hours, often sooner.
+        </p>
+        <p>
+          <strong>What to Include:</strong> Be as detailed as possible. The more information you provide, 
+          the faster we can help.
+        </p>
+        <a href="mailto:support@pixelrng.com">Email PixelRNG Support</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+      
+      <h3>How do I enable notifications?</h3>
+      <p>
+        Go to your device Settings → Apps → [Game Name] → Notifications, and toggle notifications on.
+      </p>
+
+      <h3>How do I turn off ads?</h3>
+      <p>
+        Our games are free to play. Ads help us keep them free. You can disable personalized ads 
+        in your device settings without removing all ads.
+      </p>
+
+      <h3>Can I play offline?</h3>
+      <p>
+        Our games are designed to work offline. Progress will sync when you reconnect to the internet.
+      </p>
+
+      <h3>What if I lose my progress?</h3>
+      <p>
+        If the game supports accounts, sign back in. If you're unregistered, we're unable to recover lost progress.
+      </p>
+
+      <h3>Is the game available on [specific device]?</h3>
+      <p>
+        Check the <a href="games.html">Games page</a> for platform availability, or search for the game 
+        on the iOS App Store or Google Play Store.
+      </p>
+
+      <h3>How old do I need to be to play?</h3>
+      <p>
+        Our games are rated for general audiences (iOS 4+, Google Play T for Teen+). 
+        Players under 13 should have parental supervision.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="privacy.html">Privacy</a> | 
+    <a href="terms.html">Terms</a> | 
+    <a href="data-deletion.html">Data Deletion</a> | 
+    <a href="support.html">Support</a> |
+    <a href="https://www.pixelrng.com">Home</a>
+    <br>
+    © 2025 PixelRNG LLC. All rights reserved.
+  </footer>
+</body>
+</html>

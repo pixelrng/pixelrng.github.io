@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Games — PixelRNG</title>
+  <link rel="icon" href="Assets/logo.png" type="image/png" />
+  <meta name="description" content="Discover PixelRNG games — Innovative mobile games crafted with imagination.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom right, #f8f9fb, #e9ecf1);
+      color: #333;
+    }
+
+    header {
+      background: #1e1e2f;
+      color: #fff;
+      padding: 40px 20px 30px;
+      text-align: center;
+    }
+
+    header img {
+      height: 48px;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin: 10px 0 5px;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #ccc;
+    }
+
+    nav {
+      background: #2a2a44;
+      text-align: center;
+      padding: 12px 0;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      color: #1abc9c;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h2 {
+      color: #1e1e2f;
+      font-size: 1.8rem;
+      margin-top: 0;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+      margin: 30px 0;
+    }
+
+    .game-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .game-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+
+    .game-card-header {
+      position: relative;
+      background: linear-gradient(135deg, #2a2a44 0%, #1e1e2f 100%);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .game-icon {
+      width: 100px;
+      height: 100px;
+      margin: 0 auto 15px;
+      border-radius: 20px;
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .game-icon img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 16px;
+    }
+
+    .game-card-header h3 {
+      color: white;
+      margin: 0;
+      font-size: 1.3rem;
+    }
+
+    .game-status {
+      display: inline-block;
+      background: #1abc9c;
+      color: white;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-top: 10px;
+      text-transform: uppercase;
+    }
+
+    .game-status.coming-soon {
+      background: #f39c12;
+    }
+
+    .game-card-content {
+      padding: 20px;
+    }
+
+    .game-description {
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .game-info {
+      margin: 15px 0;
+      padding: 12px;
+      background: #f8f9fb;
+      border-radius: 8px;
+    }
+
+    .info-label {
+      display: block;
+      font-weight: 600;
+      color: #1e1e2f;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .info-value {
+      color: #555;
+      font-size: 0.9rem;
+    }
+
+    .platforms-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 5px;
+    }
+
+    .platform-badge {
+      background: white;
+      border: 1px solid #ddd;
+      color: #555;
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .platforms-list .ios {
+      border-color: #666;
+      background: #f5f5f5;
+    }
+
+    .platforms-list .android {
+      border-color: #3ddc84;
+      color: #3ddc84;
+    }
+
+    .platforms-list .steam {
+      border-color: #1b2838;
+      background: #1b2838;
+      color: white;
+    }
+
+    .game-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .game-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 15px;
+      background: #1abc9c;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background 0.2s;
+    }
+
+    .game-link:hover {
+      background: #159b82;
+    }
+
+    .game-link.secondary {
+      background: #e8f4f8;
+      color: #0d5a66;
+      border: 1px solid #b3dfe0;
+    }
+
+    .game-link.secondary:hover {
+      background: #d0ebf0;
+    }
+
+    .game-link.disabled {
+      background: #ccc;
+      color: #999;
+      cursor: not-allowed;
+    }
+
+    .coming-soon-section {
+      text-align: center;
+      padding: 30px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      margin-top: 20px;
+    }
+
+    .coming-soon-section h3 {
+      color: #1e1e2f;
+      margin-top: 0;
+    }
+
+    .coming-soon-section p {
+      color: #888;
+      margin: 10px 0;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 40px 20px;
+      color: #888;
+    }
+
+    .empty-state p {
+      font-size: 1rem;
+      margin: 10px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #888;
+      font-size: 0.9rem;
+      border-top: 1px solid #e0e0e0;
+      margin-top: 40px;
+    }
+
+    footer a {
+      margin: 0 10px;
+      color: #1abc9c;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 10px;
+      }
+
+      .games-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .game-links {
+        flex-direction: row;
+      }
+
+      .game-link {
+        flex: 1;
+        font-size: 0.8rem;
+        padding: 8px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="Assets/logo.png" alt="PixelRNG Logo" />
+    <h1>PixelRNG</h1>
+    <p>Innovative Games fueled by imagination</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="games.html">Games</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Published Games</h2>
+      <div class="games-grid">
+        <!-- Rails & Metal -->
+        <div class="game-card">
+          <div class="game-card-header">
+            <div class="game-icon">
+              <img src="Assets/RailsAndMetal/icon.png" alt="Rails & Metal" />
+            </div>
+            <h3>Rails & Metal</h3>
+            <span class="game-status">Available</span>
+          </div>
+          <div class="game-card-content">
+            <p class="game-description">
+              Build your railway empire, transport valuable cargo, earn gold and unlock new locomotives. 
+              Upgrade your trains and deliver freight across scenic landscapes in this physics-based railway adventure.
+            </p>
+            
+            <div class="game-info">
+              <span class="info-label">Genre</span>
+              <span class="info-value">Train Simulation, Casual</span>
+            </div>
+
+            <div class="game-info">
+              <span class="info-label">Platforms</span>
+              <div class="platforms-list">
+                <span class="platform-badge ios">iOS</span>
+                <span class="platform-badge android">Android</span>
+              </div>
+            </div>
+
+            <div class="game-links">
+              <a href="https://apps.apple.com/us/app/rails-and-metal-hd/id1222120593" target="_blank" rel="noopener noreferrer" class="game-link">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=com.turbulence101games.railsandmetal" target="_blank" rel="noopener noreferrer" class="game-link">Google Play</a>
+              <a href="support.html" class="game-link secondary">Get Support</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Train Clicker Idle Evolution -->
+        <div class="game-card">
+          <div class="game-card-header">
+            <div class="game-icon">
+              <img src="Assets/TrainClickerEvolution/icon.png" alt="Train Clicker Idle Evolution" />
+            </div>
+            <h3>Train Clicker Idle Evolution</h3>
+            <span class="game-status">Available</span>
+          </div>
+          <div class="game-card-content">
+            <p class="game-description">
+              Embark on a relaxing railway journey as you evolve your train from a humble handcar into 
+              a powerful locomotive. Unlock engineers, automate production, collect upgrades and explore 
+              beautifully crafted environments at your own pace.
+            </p>
+            
+            <div class="game-info">
+              <span class="info-label">Genre</span>
+              <span class="info-value">Idle, Train Tycoon</span>
+            </div>
+
+            <div class="game-info">
+              <span class="info-label">Platforms</span>
+              <div class="platforms-list">
+                <span class="platform-badge ios">iOS</span>
+                <span class="platform-badge android">Android</span>
+              </div>
+            </div>
+
+            <div class="game-links">
+              <a href="https://apps.apple.com/us/app/trainclicker-idle-evolution/id1549726315" target="_blank" rel="noopener noreferrer" class="game-link">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=com.Turbulence101Games.trainclickerevolution" target="_blank" rel="noopener noreferrer" class="game-link">Google Play</a>
+              <a href="support.html" class="game-link secondary">Get Support</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Coming Soon</h2>
+      <div class="games-grid">
+        <!-- Rails & Metal II -->
+        <div class="game-card">
+          <div class="game-card-header">
+            <div class="game-icon">
+              <img src="Assets/RailsAndMetalII/icon.svg" alt="Rails & Metal II" />
+            </div>
+            <h3>Rails & Metal II</h3>
+            <span class="game-status coming-soon">Coming Soon</span>
+          </div>
+          <div class="game-card-content">
+            <p class="game-description">
+              A cozy railway adventure set in a beautifully crafted 3D world. Discover new destinations, 
+              deliver cargo, unlock locomotives and help cities flourish as you build your railway journey.
+            </p>
+            
+            <div class="game-info">
+              <span class="info-label">Platform</span>
+              <span class="info-value">PC</span>
+            </div>
+
+            <div class="game-info">
+              <span class="info-label">Genre</span>
+              <span class="info-value">Railway Adventure, Cozy</span>
+            </div>
+
+            <div style="text-align: center; padding: 20px 0; color: #888;">
+              <p style="margin: 0; font-size: 0.9rem;">Release date and store links coming soon</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div style="background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); padding: 30px; text-align: center;">
+        <h3 style="color: #1e1e2f; margin-top: 0;">Need Help?</h3>
+        <p style="color: #555; margin: 10px 0;">
+          Have a question about our games, found a bug, or need support?
+        </p>
+        <a href="support.html" style="display: inline-block; background: #1abc9c; color: white; padding: 12px 24px; border-radius: 6px; text-decoration: none; font-weight: 600;">
+          Visit Player Support
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="privacy.html">Privacy</a> | 
+    <a href="terms.html">Terms</a> | 
+    <a href="data-deletion.html">Data Deletion</a> | 
+    <a href="support.html">Support</a> |
+    <a href="https://www.pixelrng.com">Home</a>
+    <br>
+    © 2025 PixelRNG LLC. All rights reserved.
+  </footer>
+</body>
+</html>

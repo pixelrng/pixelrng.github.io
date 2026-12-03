@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <style>
+      .railway-bg { fill: #1e1e2f; }
+      .track { fill: #8B4513; }
+      .track-line { stroke: #D3D3D3; stroke-width: 20; }
+      .train { fill: #E74C3C; }
+      .wheels { fill: #333; }
+    </style>
+  </defs>
+  
+  <rect class="railway-bg" width="1024" height="1024"/>
+  
+  <!-- Railroad tracks -->
+  <line class="track-line" x1="100" y1="600" x2="900" y2="600"/>
+  <line class="track-line" x1="100" y1="700" x2="900" y2="700"/>
+  
+  <!-- Track sleepers -->
+  <g class="track">
+    <rect x="120" y="580" width="40" height="140"/>
+    <rect x="220" y="580" width="40" height="140"/>
+    <rect x="320" y="580" width="40" height="140"/>
+    <rect x="420" y="580" width="40" height="140"/>
+    <rect x="520" y="580" width="40" height="140"/>
+    <rect x="620" y="580" width="40" height="140"/>
+    <rect x="720" y="580" width="40" height="140"/>
+    <rect x="820" y="580" width="40" height="140"/>
+  </g>
+  
+  <!-- Locomotive -->
+  <rect class="train" x="300" y="400" width="200" height="150" rx="20"/>
+  
+  <!-- Engine cabin -->
+  <rect fill="#C0392B" x="380" y="350" width="80" height="80" rx="10"/>
+  
+  <!-- Wheels -->
+  <circle class="wheels" cx="350" cy="580" r="40"/>
+  <circle class="wheels" cx="450" cy="580" r="40"/>
+  
+  <!-- Smoke -->
+  <circle fill="#CCCCCC" opacity="0.7" cx="420" cy="300" r="30"/>
+  <circle fill="#CCCCCC" opacity="0.5" cx="400" cy="250" r="25"/>
+  
+  <!-- Gold accent -->
+  <rect fill="#F39C12" x="310" y="420" width="20" height="40"/>
+  <rect fill="#F39C12" x="470" y="420" width="20" height="40"/>
+  
+  <!-- Text -->
+  <text x="512" y="900" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#1abc9c" text-anchor="middle">Rails & Metal</text>
+</svg>

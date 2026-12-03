@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <style>
+      .bg { fill: #0F3460; }
+      .sky-gradient { fill: #16213E; }
+      .train-modern { fill: #533483; }
+      .accent { fill: #E94560; }
+      .wheels { fill: #111; }
+      .light { fill: #FFD700; }
+    </style>
+  </defs>
+  
+  <!-- Background - night/cozy theme -->
+  <rect class="bg" width="1024" height="1024"/>
+  
+  <!-- Sky -->
+  <rect class="sky-gradient" width="1024" height="600"/>
+  
+  <!-- Ground with grass -->
+  <rect fill="#2D6A4F" width="1024" height="424" y="600"/>
+  
+  <!-- Path/tracks -->
+  <line stroke="#8B7355" stroke-width="40" x1="50" y1="650" x2="1000" y2="650"/>
+  <line stroke="#8B7355" stroke-width="40" x1="50" y1="750" x2="1000" y2="750"/>
+  
+  <!-- Modern locomotive - 3D feel -->
+  <g transform="translate(150, 300)">
+    <!-- Main streamlined body -->
+    <path class="train-modern" d="M 50 150 L 350 150 Q 380 150 380 180 L 380 300 Q 380 330 350 330 L 50 330 Q 20 330 20 300 L 20 180 Q 20 150 50 150 Z"/>
+    
+    <!-- Cabin windows -->
+    <rect class="light" x="80" y="40" width="60" height="80" rx="10"/>
+    <rect class="light" x="170" y="40" width="60" height="80" rx="10"/>
+    
+    <!-- Headlight -->
+    <circle class="light" cx="30" cy="150" r="25"/>
+    
+    <!-- Accent stripe -->
+    <rect class="accent" x="20" y="250" width="360" height="20"/>
+    
+    <!-- Wheels -->
+    <circle class="wheels" cx="100" cy="360" r="50"/>
+    <circle class="wheels" cx="280" cy="360" r="50"/>
+    
+    <!-- Pantograph/power line -->
+    <line stroke="#666" stroke-width="8" x1="150" y1="20" x2="150" y2="-30"/>
+    <line stroke="#666" stroke-width="8" x1="230" y1="20" x2="230" y2="-30"/>
+  </g>
+  
+  <!-- Passenger car behind -->
+  <g transform="translate(540, 350)">
+    <rect class="train-modern" x="0" y="100" width="240" height="200" rx="20"/>
+    <rect class="light" x="20" y="130" width="40" height="40"/>
+    <rect class="light" x="70" y="130" width="40" height="40"/>
+    <rect class="light" x="120" y="130" width="40" height="40"/>
+    <rect class="light" x="170" y="130" width="40" height="40"/>
+    <circle class="wheels" cx="60" cy="330" r="45"/>
+    <circle class="wheels" cx="180" cy="330" r="45"/>
+  </g>
+  
+  <!-- Stars/cozy elements -->
+  <circle class="light" cx="150" cy="100" r="4" opacity="0.7"/>
+  <circle class="light" cx="800" cy="80" r="3" opacity="0.6"/>
+  <circle class="light" cx="900" cy="150" r="4" opacity="0.7"/>
+  <circle class="light" cx="950" cy="120" r="3" opacity="0.5"/>
+  
+  <!-- Text -->
+  <text x="512" y="930" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#E94560" text-anchor="middle">Rails & Metal II</text>
+</svg>
