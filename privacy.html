@@ -113,6 +113,13 @@
       text-decoration: underline;
     }
 
+    main a {
+      color: #086952;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+      overflow-wrap: anywhere;
+    }
+
     footer {
       text-align: center;
       padding: 30px 20px;
@@ -160,7 +167,7 @@
 
   <main>
     <section>
-      <div class="last-updated">Last updated: December 2026</div>
+      <div class="last-updated">Last updated <time datetime="2026-12-24">December 24, 2026</time></div>
       <h2>Privacy Policy</h2>
       <p>
         PixelRNG ("we," "us," "our," or "Company") is committed to protecting your privacy. 
@@ -176,7 +183,7 @@
         Our games may collect information necessary for gameplay, analytics, and service improvement:
       </p>
       <ul>
-        <li><strong>Device Information:</strong> Device type, operating system version, unique device identifier (iOS) or advertising ID (Android)</li>
+        <li><strong>Device information</strong> includes your device model, operating system, language and, where permitted, an advertising identifier such as the iOS IDFA or Android advertising ID.</li>
         <li><strong>Application Information:</strong> App version, installation date, crash reports</li>
         <li><strong>Gameplay Data:</strong> Game progress, achievements, in-game events, session duration</li>
         <li><strong>Diagnostic Data:</strong> Performance metrics, error logs (to identify and fix bugs)</li>
@@ -210,7 +217,7 @@
         <li><strong>Analytics and Improvement:</strong> Analyze usage patterns, optimize game mechanics, identify and fix bugs</li>
         <li><strong>Support:</strong> Respond to your inquiries, provide technical assistance, process refund requests</li>
         <li><strong>Personalization:</strong> Customize your experience within the game</li>
-        <li><strong>Advertising:</strong> Display relevant ads through third-party networks (see Section 4)</li>
+        <li><strong>Advertising</strong> helps fund our games. We use ad data to select and measure ads, limit how often they appear, deliver in-game rewards, diagnose errors and detect invalid activity. See <a href="#advertising">Section 4</a>.</li>
         <li><strong>Legal Compliance:</strong> Meet legal obligations and enforce agreements</li>
       </ul>
     </section>
@@ -229,20 +236,26 @@
         These providers include:
       </p>
       <ul>
-        <li><strong>Analytics Platforms:</strong> Firebase, Mixpanel, AppsFlyer (to analyze app usage)</li>
+        <li><strong>Analytics platforms</strong> may include <a href="https://firebase.google.com/support/privacy">Google Firebase</a>, Mixpanel and AppsFlyer, depending on the app. TrainClicker also offers optional <a href="https://docs.bytebrew.io/BBSettings/privacypolicy">ByteBrew analytics</a> for gameplay and ad measurement. This option is off by default.</li>
         <li><strong>Crash Reporting:</strong> Services that help us identify and fix application issues</li>
         <li><strong>Cloud Infrastructure:</strong> Services that host our backend systems</li>
         <li><strong>Payment Processors:</strong> Platform stores (Apple App Store, Google Play) handle in-app purchases</li>
       </ul>
 
-      <h3>Advertising Networks</h3>
+      <h3>Advertising partners</h3>
       <p>
-        Our applications may display advertisements from third-party ad networks. These networks may collect 
-        information about your device and interactions with ads. We recommend reviewing their privacy policies:
+        The advertising services in a game can vary by app, version, platform and region.
+        When a game requests an ad, participating networks may receive information about the request
+        even if their ad is never shown.
       </p>
       <ul>
-        <li>Google AdMob (AdSense)</li>
-        <li>Other third-party ad networks integrated in our apps</li>
+        <li>In versions of TrainClicker that use <strong>Unity LevelPlay</strong>, the service invites networks such as <strong>Unity Ads</strong>
+          and <strong>ironSource Ads</strong> to bid to show an ad.
+          Read <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s privacy policy for players and app users</a>.</li>
+        <li><strong>Google AdMob</strong> may serve ads in some apps and earlier versions of TrainClicker.
+          TrainClicker also uses Google’s User Messaging Platform to present privacy choices where applicable.
+          This service can run even when AdMob ads are disabled.
+          Learn <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps and sites</a>.</li>
       </ul>
 
       <h3>Legal and Business Requirements</h3>
@@ -263,33 +276,51 @@
       </p>
     </section>
 
-    <section>
-      <h2>4. Advertisements and Tracking Technologies</h2>
-      
-      <h3>Ad Networks and Interest-Based Advertising</h3>
+    <section id="advertising">
+      <h2>4. Advertising and Your Choices</h2>
+      <h3>What happens when a game requests an ad</h3>
       <p>
-        Our applications may use third-party advertising networks that employ cookies, web beacons, and similar technologies 
-        to serve targeted ads. These ad networks may:
+        Our games and advertising partners may process your IP address, approximate location inferred from it,
+        device and app details, permitted identifiers and privacy choices. They may also record which ad was
+        requested, whether it loaded, appeared or failed, and whether you interacted with or completed it.
+        Partners may share this information with their bidding, advertising and measurement partners.
       </p>
-      <ul>
-        <li>Collect information about your interactions across multiple apps and websites</li>
-        <li>Use this information to serve personalized advertisements</li>
-        <li>Share information with other advertisers and data brokers</li>
-      </ul>
-
-      <h3>Your Ad Choices</h3>
       <p>
-        You can limit interest-based advertising on your device:
+        Depending on your choices and applicable law, partners may use activity across apps and websites
+        to personalize ads. If you decline personalization, you may still see ads based on the game or
+        your approximate location. Partners may still process data to deliver and measure those ads,
+        limit repetition and prevent fraud.
       </p>
-      <ul>
-        <li><strong>iOS:</strong> Settings → Privacy → Apple Advertising → Personalized Ads (toggle off)</li>
-        <li><strong>Android:</strong> Google Play Services Settings → Ads → Reset Advertising ID or disable personalized ads</li>
-      </ul>
-
-      <h3>Google AdSense and Ad Cookies</h3>
+      <h3>Rewards and ad frequency in TrainClicker</h3>
       <p>
-        Our website uses Google AdSense. Google may use cookies and similar technologies to serve ads. You can opt out 
-        of personalized ads through Google's Ad Settings at <a href="https://adssettings.google.com" target="_blank">https://adssettings.google.com</a>.
+        You choose whether to watch a rewarded ad. The game uses the ad network’s completion signal to
+        grant the reward and update eligible objectives. You never need to click an ad to earn a reward.
+        The game stores reward records and recent ad and purchase times on your device to prevent
+        duplicate payouts and limit automatic ad breaks.
+      </p>
+      <p>
+        When analytics is enabled, the game may send Firebase the ad placement, format, network,
+        load errors, impressions, clicks and reward outcomes. We use identifiers for individual ad attempts
+        and reward claims to diagnose problems such as a missing reward.
+      </p>
+      <h3>How to change your choices</h3>
+      <ul>
+        <li><strong>TrainClicker</strong> — Open Settings → General → Privacy. Select <strong>Ad privacy choices</strong>
+          where available to review or change your consent. You can switch optional ByteBrew analytics
+          on or off separately in the same menu.</li>
+        <li><strong>Unity Ads</strong> — Where available, the Data Privacy icon on a Unity ad opens
+          Unity’s controls for personalized advertising.</li>
+        <li><strong>iPhone and iPad</strong> — Go to Settings → Privacy &amp; Security → Tracking to review
+          <a href="https://support.apple.com/en-us/102420">app tracking permissions</a>.</li>
+        <li><strong>Android</strong> — Search Settings for “Ads” or “Advertising ID” to
+          <a href="https://support.google.com/android/answer/12461628">reset or delete your advertising ID</a>
+          where available. Options vary by device and Android version.</li>
+      </ul>
+      <h3>Website advertising</h3>
+      <p>
+        Where our website uses Google AdSense, Google may use cookies and similar technologies to
+        deliver and measure ads. You can manage cookies in your browser and
+        <a href="https://support.google.com/My-Ad-Center-Help/answer/12155764?hl=en">adjust your Google ad preferences</a>.
       </p>
     </section>
 
@@ -372,7 +403,8 @@
       </p>
       <ul>
         <li><strong>EU/EEA (GDPR):</strong> Right to access, rectification, erasure, restriction, portability, and objection</li>
-        <li><strong>California (CCPA):</strong> Right to know, delete, and opt-out of sales</li>
+        <li><strong>California (CCPA)</strong> — Where applicable, you can request access, correction or deletion.
+          You can also opt out of the sale of personal information or its sharing for advertising across different businesses’ apps and websites.</li>
         <li><strong>Other Jurisdictions:</strong> Similar privacy protections may apply</li>
       </ul>
       <p>
